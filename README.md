@@ -35,4 +35,5 @@ flowchart LR
 - Replaced a **hand-built monthly NPD workbook** with a board refreshing **every 15 min** at 0.15% residual
 - Tracked **65 launch steps** with owners and escalations by wiring **SharePoint + Power Automate** to Pulse
 - Sent **194 field-force incentive messages** with an **approve-before-send** step by building a WhatsApp pipeline
+- Cut sales-report turnaround from **days to same-day** by automating recurring reports in **Python**
 <!--/AUTO-->
