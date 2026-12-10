@@ -1,4 +1,4 @@
-# Sales Commercial Analytics
+# Sales & commercial analytics
 
 Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene
 
