@@ -32,6 +32,7 @@ flowchart LR
 - Rebuilt **19 months** of E-Com fill rate (from Apr-25) by backfilling missing PO numbers from Oracle to **99.4-100%**
 - Flagged **E-Com DSO 37 days (red)** by automating **AR ageing + DSO RAG** across 12 E-Com and 18 MT parties
 - Load every month's **demand plan for 4 channels** (Dec-26: 4.28 Cr units, 17,406 lines) into coverage and fill-rate boards
+- Cut **Modern Trade plan error from 64% to 48%** and lost sales on orders above plan by **20%** (Sep-Dec back-test) by building a **chain x depot x product-family forecast** that never plans below open customer orders and adds a fill-rate-driven safety buffer; Jan-27 plan covers **3,980 lines**
 - Replaced a **hand-built monthly NPD workbook** with a board refreshing **every 15 min** at 0.15% residual
 - Tracked **65 launch steps** with owners and escalations by wiring **SharePoint + Power Automate** to Pulse
 - Sent **194 field-force incentive messages** with an **approve-before-send** step by building a WhatsApp pipeline
