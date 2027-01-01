@@ -32,7 +32,7 @@ flowchart LR
 - Rebuilt **19 months** of E-Com fill rate (from Apr-25) by backfilling missing PO numbers from Oracle to **99.4-100%**
 - Flagged **E-Com DSO 37 days (red)** by automating **AR ageing + DSO RAG** across 12 E-Com and 18 MT parties, then extended it to **1,870+ HFS distributors** (30-day sales within 0.2% of the warehouse)
 - Load every month's **demand plan for 4 channels** (Dec-26: 4.28 Cr units, 17,406 lines; Jan-27: 4.11 Cr units, 16,704 lines across the first 3 channels) into coverage and fill-rate boards
-- Replaced a hand-refreshed **E-Com plan vs run-rate Excel** with a live board rebuilt **9x a day in ~4 s**, by porting its 5 views (customer, category, SKU and combinations; value, volume or quantity) to a self-contained HTML app, matching the original on **537 of 537 rows**; shows expected month-end sales, gap to plan and sales needed per day
+- Replaced a hand-refreshed **E-Com plan vs run-rate Excel** with a live board rebuilt **every night in ~4 s**, by porting its 5 views (customer, category, SKU and combinations; value, volume or quantity) to a self-contained HTML app, matching the original on **537 of 537 rows**; shows expected month-end sales, gap to plan and sales needed per day
 - Cut **Modern Trade plan error from 64% to 48%** and lost sales on orders above plan by **20%** (Sep-Dec back-test) by building a **chain x depot x product-family forecast** that never plans below open customer orders and adds a fill-rate-driven safety buffer; Jan-27 plan covers **3,980 lines**
 - Replaced a **hand-built monthly NPD workbook** with a board refreshing **every 15 min** at 0.15% residual
 - Tracked **65 launch steps** with owners and escalations by wiring **SharePoint + Power Automate** to Pulse
