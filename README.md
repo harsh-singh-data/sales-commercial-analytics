@@ -35,6 +35,6 @@ flowchart LR
 - Cut **Modern Trade plan error from 64% to 48%** and lost sales on orders above plan by **20%** (Sep-Dec back-test) by building a **chain x depot x product-family forecast** that never plans below open customer orders and adds a fill-rate-driven safety buffer; Jan-27 plan covers **3,980 lines**
 - Replaced a **hand-built monthly NPD workbook** with a board refreshing **every 15 min** at 0.15% residual
 - Tracked **65 launch steps** with owners and escalations by wiring **SharePoint + Power Automate** to Pulse
-- Sent **194 field-force incentive messages** with an **approve-before-send** step by building a WhatsApp pipeline
+- Generated **194 field-force incentive messages** with an **approve-before-send** step by building a WhatsApp pipeline
 - Cut sales-report turnaround from **days to same-day** by automating recurring reports in **Python**
 <!--/AUTO-->
